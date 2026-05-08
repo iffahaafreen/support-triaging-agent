@@ -1,5 +1,3 @@
-Here is a polished `README.md` for your GitHub repo—ready to copy into your root folder.
-
 ```markdown
 # Support Triage Agent
 
@@ -115,5 +113,3 @@ For a full description of the design decisions and limitations, see [`code/READM
 
 This project was built for the HackerRank Orchestrate hackathon (May 2026). No specific license is attached – feel free to use it for learning and portfolio purposes.
 ```
-
-Place this at the root of your repository, alongside your `code/` and `support_tickets/` folders. Good luck with GitHub, and congratulations again on the project!
