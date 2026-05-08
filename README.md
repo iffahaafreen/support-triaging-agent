@@ -1,4 +1,3 @@
-```markdown
 # Support Triage Agent
 
 A **terminal-based AI agent** that triages support tickets across three ecosystems—**HackerRank**, **Claude**, and **Visa**—using only a provided local support corpus.
@@ -83,8 +82,6 @@ support-triage-agent/
 - **Escalation Logic** – explicit rules for high‑risk, vague, or out‑of‑scope tickets
 - **Product Area Normalizer** – maps verbose breadcrumb paths (e.g. “Account Settings > Manage Account”) to short slugs (`community`, `screen`, etc.)
 
-For a full description of the design decisions and limitations, see [`code/README.md`](code/README.md).
-
 ---
 
 ## Example Output
@@ -111,5 +108,4 @@ For a full description of the design decisions and limitations, see [`code/READM
 
 ## License
 
-This project was built for the HackerRank Orchestrate hackathon (May 2026). No specific license is attached – feel free to use it for learning and portfolio purposes.
-```
+This project was built for the HackerRank Orchestrate hackathon (May 2026).
