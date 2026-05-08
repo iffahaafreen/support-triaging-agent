@@ -1,0 +1,6 @@
+pandas
+groq
+python-dotenv
+pyyaml
+python-frontmatter
+scikit-learn
